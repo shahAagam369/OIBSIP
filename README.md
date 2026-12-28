@@ -2,4 +2,5 @@
 
 Aagam Shah · Web Development and Designing
 
-[Level 1 · Task 1 — Maati landing page](WebDev-L1-LandingPage/)
+- [Level 1 · Task 1 — Maati landing page](WebDev-L1-LandingPage/)
+- [Level 1 · Task 2 — Personal portfolio](WebDev-L1-Portfolio/)
