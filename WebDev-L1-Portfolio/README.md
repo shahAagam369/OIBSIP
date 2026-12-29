@@ -2,20 +2,20 @@
 
 Oasis Infobyte · Web Development and Designing · Level 1 · Task 2
 
-Open index.html in any modern browser. No build step, JavaScript or external assets are required.
+Run `python -m http.server 8000` in this folder and visit http://localhost:8000. No build or dependencies are needed.
 
-The page introduces my work in web development and my interest in cybersecurity. Both project cards link to their public GitHub repositories. Maati uses a screenshot of Task 1. Clear Path Export uses a typographic cover.
+| Page | Design | Preview |
+| --- | --- | --- |
+| Home | Illustrated introduction | [Phone](screen390.jpg) · [Tablet](screen768.jpg) · [Desktop](screen1440.jpg) |
+| Work | Alternating project layouts with GitHub links | [Work](work.jpg) |
+| About | Portrait and personal background | [About](about.jpg) |
+| Skills | Expandable technical disciplines | [Skills](skills.jpg) |
+| Contact | GitHub and example email | [Contact](contact.jpg) |
 
-## Layout and accessibility
+[Watch the walkthrough](walkthrough.mp4)
 
-The hero, project grid and résumé sections switch to one column at 700px. Native anchors work with a keyboard, and smooth scrolling and hover animations respect reduced-motion preferences. The editorial type and grid were inspired by [Jack Noel on Framer](https://www.framer.com/marketplace/templates/jack-noel/).
+HTML and CSS handle navigation and disclosure controls. Compatible browsers animate same-origin navigation with the View Transitions API. Other browsers use page entrance animations. Reduced-motion preferences disable movement.
 
-## Before publishing as a professional site
+Tested all five pages in Chromium at 11 viewport sizes from 320×568 to 2560×1440, including landscape and both sides of the 760px breakpoint.
 
-The generated avatar is illustrative. Replace aagam@example.com in index.html with a public address before using the email link for real enquiries.
-
-## Verification
-
-Tested in Chromium at 14 viewport sizes from 320×568 to 2560×1440, including 568×320 landscape and both sides of the breakpoint. Checked image loading, horizontal overflow, header spacing, navigation and return to top.
-
-[Phone](screen390.jpg) · [Tablet](screen768.jpg) · [Desktop](screen1440.jpg) · [Walkthrough](walkthrough.mp4)
+The avatar is an illustration. Replace aagam@example.com in contact.html before accepting enquiries. The original typography and grid drew inspiration from [Jack Noel on Framer](https://www.framer.com/marketplace/templates/jack-noel/).
