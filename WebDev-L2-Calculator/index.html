@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Summa 01 — Calculator by Aagam Shah</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="calculator.js"></script>
+</head>
+<body>
+<main>
+  <section class="case" aria-label="Calculator">
+    <header><h1>summa<span>.</span></h1><small>MODEL 01</small></header>
+    <div class="lcd">
+      <div id="formula"></div>
+      <output aria-live="polite">0</output>
+    </div>
+    <div class="keys">
+      <button class="clear">C</button>
+      <button aria-label="Backspace" data-key="Backspace"><svg width="26" height="22" viewBox="0 0 26 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 11 9 3H24V19H9Z M12 8L18 14M18 8L12 14"/></svg></button>
+      <button aria-label="Change sign">±</button><button class="op">÷</button>
+      <button>7</button><button>8</button><button>9</button><button class="op">×</button>
+      <button>4</button><button>5</button><button>6</button><button class="op">−</button>
+      <button>1</button><button>2</button><button>3</button><button class="op">+</button>
+      <button class="zero">0</button><button>.</button><button class="equals">=</button>
+    </div>
+  </section>
+  <aside>
+    <header><h2>History</h2><button id="erase" disabled>Clear history</button></header>
+    <p id="empty">Your calculations will appear here.</p>
+    <ol aria-label="Recent calculations"></ol>
+    <footer>SUMMA 01 <span>BY AAGAM SHAH</span></footer>
+  </aside>
+</main>
+</body>
+</html>
