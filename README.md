@@ -8,3 +8,4 @@ Aagam Shah · Web Development and Designing
 - [Level 2 · Task 1 — Summa calculator](WebDev-L2-Calculator/)
 - [Level 2 · Task 2 — Marie Curie tribute](WebDev-L2-TributePage/)
 - [Level 2 · Task 3 — Daybook to-do app](WebDev-L2-ToDoApp/)
+- [Level 2 · Task 4 — Folio login authentication](WebDev-L2-LoginAuthentication/)
