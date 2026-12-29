@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Degrees — Temperature converter</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="converter.js"></script>
+</head>
+<body>
+  <main>
+    <header><strong>Degrees<span>°</span></strong><small>By Aagam Shah</small></header>
+    <div class="instrument">
+      <form novalidate>
+        <h1>Temperature<br>converter</h1>
+        <div class="labels">
+          <label for="value">Temperature</label>
+          <button type="button" id="sign" aria-label="Toggle negative sign">+/−</button>
+        </div>
+        <div class="entry">
+          <input id="value" inputmode="decimal" value="25" required autocomplete="off" aria-describedby="error">
+          <b id="suffix" aria-hidden="true">°C</b>
+        </div>
+        <p role="alert" id="error"></p>
+        <fieldset>
+          <legend>From</legend>
+          <div class="units">
+            <label><input type="radio" name="unit" value="C" checked><span>Celsius</span></label>
+            <label><input type="radio" name="unit" value="F"><span>Fahrenheit</span></label>
+            <label><input type="radio" name="unit" value="K"><span>Kelvin</span></label>
+          </div>
+        </fieldset>
+        <button class="convert">Convert <span aria-hidden="true">→</span></button>
+      </form>
+      <section aria-label="Results">
+        <small id="status">Converted values</small>
+        <output aria-live="polite">
+          <span>Celsius <strong id="C"></strong></span>
+          <span>Fahrenheit <strong id="F"></strong></span>
+          <span>Kelvin <strong id="K"></strong></span>
+        </output>
+        <div class="scale" aria-hidden="true"></div>
+        <div class="note">Rounded to two decimal places</div>
+      </section>
+    </div>
+    <details><summary>How are temperatures converted?</summary>
+      <p>Start with Celsius. Multiply by 1.8 and add 32 for Fahrenheit, or add 273.15 for Kelvin. To go back, reverse those steps.</p>
+      <p>Absolute zero is −273.15 °C, −459.67 °F or 0 K.</p>
+    </details>
+  </main>
+</body>
+</html>
