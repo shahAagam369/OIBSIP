@@ -1,5 +1,29 @@
 # Degrees — Temperature Converter
 
+**OIBSIP_WebDevelopment_3** · Web Development and Designing · Level 1, Task 3
+
+[Open site](https://oibsip-degrees-as369.vercel.app) · [Implementation report](REPORT.md) · [Short preview](walkthrough.mp4)
+
+## Objective
+
+Convert temperatures between Celsius, Fahrenheit and Kelvin while rejecting invalid values.
+
+## Steps performed
+
+1. Created a labelled numeric entry with unit selection and a sign toggle.
+2. Validated the original scale before conversion and calculated through Celsius.
+3. Checked empty input, negative values, decimal commas and all three absolute-zero limits.
+
+## Tools used
+
+HTML5, CSS, vanilla JavaScript, Constraint Validation API.
+
+## Outcome
+
+The tool shows all three scales to two decimals and clears stale results when input changes.
+
+## Project notes
+
 Aagam Shah · Oasis Infobyte · Web Development and Designing · Level 1, Task 3
 
 Open index.html in a browser. The app runs offline with HTML, CSS and vanilla JavaScript.

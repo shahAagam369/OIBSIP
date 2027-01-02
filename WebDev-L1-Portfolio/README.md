@@ -1,5 +1,29 @@
 # Aagam Shah — Personal Portfolio
 
+**OIBSIP_WebDevelopment_2** · Web Development and Designing · Level 1, Task 2
+
+[Open site](https://oibsip-portfolio-as369.vercel.app) · [Implementation report](REPORT.md) · [Short preview](walkthrough.mp4)
+
+## Objective
+
+Present projects, skills and contact information in a five-page portfolio.
+
+## Steps performed
+
+1. Separated the introduction, projects, biography, skills and contact into individual pages.
+2. Built shared navigation, different page layouts and links to the project repositories.
+3. Checked the responsive grid, keyboard navigation and reduced-motion styling.
+
+## Tools used
+
+HTML5, CSS Grid, View Transitions, native disclosure controls.
+
+## Outcome
+
+Visitors can explore two projects and expand skill groups. The avatar is illustrative and the contact email is a placeholder.
+
+## Project notes
+
 Oasis Infobyte · Web Development and Designing · Level 1 · Task 2
 
 Run `python -m http.server 8000` in this folder and visit http://localhost:8000. No build or dependencies are needed.

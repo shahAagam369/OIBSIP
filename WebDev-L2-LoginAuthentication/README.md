@@ -1,5 +1,29 @@
 # Folio — Login Authentication System
 
+**OIBSIP_WebDevelopment_7** · Web Development and Designing · Level 2, Task 4
+
+[Open site](https://oibsip-folio-auth-as369.vercel.app) · [Implementation report](REPORT.md) · [Short preview](walkthrough.mp4)
+
+## Objective
+
+Restrict dashboard access to authenticated users and revoke sessions on logout.
+
+## Steps performed
+
+1. Implemented registration with server-side validation and unique usernames.
+2. Stored password hashes and issued a new session cookie after login.
+3. Tested direct access, duplicate registration, expiry and reuse of a logged-out session.
+
+## Tools used
+
+Node.js, Express, SQLite, Argon2id, Helmet, browser cookies.
+
+## Outcome
+
+The local SQLite implementation passed integration tests. The hosted demo uses private Vercel Blob storage and test credentials only.
+
+## Project notes
+
 Oasis Infobyte · Web Development and Designing · Level 2, Task 4
 
 ## Run locally

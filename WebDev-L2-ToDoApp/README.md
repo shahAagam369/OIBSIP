@@ -1,5 +1,29 @@
 # Daybook — To-Do Web App
 
+**OIBSIP_WebDevelopment_6** · Web Development and Designing · Level 2, Task 3
+
+[Open site](https://oibsip-daybook-as369.vercel.app) · [Implementation report](REPORT.md) · [Short preview](walkthrough.mp4)
+
+## Objective
+
+Manage pending and completed tasks and retain changes after a page refresh.
+
+## Steps performed
+
+1. Built a task form, two lists and a progress indicator.
+2. Implemented inline editing, completion, reopening and permanent deletion.
+3. Checked blank entries, long text, keyboard cancellation and refresh persistence.
+
+## Tools used
+
+HTML5, CSS, vanilla JavaScript, localStorage.
+
+## Outcome
+
+Tasks and timestamps persist in the same browser when storage is available. There is no cross-device sync.
+
+## Project notes
+
 Oasis Infobyte · Web Development and Designing · Level 2, Task 3
 
 Open index.html in a browser or run `python -m http.server 8000` in this folder and visit http://localhost:8000. The app uses HTML, CSS and vanilla JavaScript without dependencies.

@@ -1,5 +1,29 @@
 # Pie Club — Pizza Delivery Full-Stack Application
 
+**OIBSIP_WebDevelopment_8** · Web Development and Designing · Level 3, Task 1
+
+[Browser simulation](https://oibsip-pie-club-as369.vercel.app) · [Implementation report](REPORT.md) · [Short preview](walkthrough.mp4)
+
+## Objective
+
+Connect customer ordering, staff fulfilment and ingredient inventory in one pizza delivery application.
+
+## Steps performed
+
+1. Built a four-step configurator, server-side pricing and a review screen.
+2. Implemented account verification, role checks, inventory reservations and order updates.
+3. Tested separate customer and staff sessions with local MongoDB, simulated checkout and a file mailbox.
+
+## Tools used
+
+React, Vite, Node.js, Express, MongoDB, JWT, Nodemailer, node-cron, Razorpay test integration.
+
+## Outcome
+
+The local test confirmed one stock deduction per order and a low-stock alert. The public preview is browser-only. SMTP delivery and Razorpay test checkout still need external verification.
+
+## Project notes
+
 Oasis Infobyte · Web Development and Designing · Level 3 · Task 1
 
 [Interactive demo](https://oibsip-pie-club-as369.vercel.app) · [Local walkthrough](walkthrough.mp4) · [Phone](screen390.jpg) · [Tablet](screen768.jpg) · [Desktop](screen1440.jpg) · [Kitchen](kitchen.jpg)

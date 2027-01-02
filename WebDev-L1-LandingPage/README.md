@@ -1,5 +1,29 @@
 # Maati • Pottery workshops in Ahmedabad
 
+**OIBSIP_WebDevelopment_1** · Web Development and Designing · Level 1, Task 1
+
+[Open site](https://oibsip-maati-as369.vercel.app) · [Implementation report](REPORT.md) · [Short preview](walkthrough.mp4)
+
+## Objective
+
+Help first-time pottery students compare weekend workshops and enquire about a seat.
+
+## Steps performed
+
+1. Mapped the page around class selection, pickup and contact.
+2. Built a sticky navigation bar and two class listings with distinct email subjects.
+3. Checked anchor offsets, FAQ controls and the mobile layout.
+
+## Tools used
+
+HTML5, CSS Grid, Flexbox, native disclosure controls.
+
+## Outcome
+
+Visitors can compare fees and times and open a prefilled email. The studio and email address are fictional.
+
+## Project notes
+
 Aagam Shah | Oasis Infobyte | Web Development and Designing | Level 1, Task 1
 
 A first-time visitor can compare two weekend classes, check what the fee covers and open a prefilled email for the class they prefer.

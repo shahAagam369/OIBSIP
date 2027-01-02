@@ -1,5 +1,29 @@
 # Marie Curie — Tribute Page
 
+**OIBSIP_WebDevelopment_5** · Web Development and Designing · Level 2, Task 2
+
+[Open site](https://oibsip-marie-curie-as369.vercel.app) · [Implementation report](REPORT.md) · [Short preview](walkthrough.mp4)
+
+## Objective
+
+Tell Marie Curie’s story through a historical portrait, a biography and a timeline.
+
+## Steps performed
+
+1. Researched the biography, chronology, quote and image rights.
+2. Built four paragraphs, a quotation and seven dated milestones.
+3. Checked the chapter links, portrait loading and mobile layout.
+
+## Tools used
+
+Semantic HTML5, CSS Grid, Wikimedia Commons, Chromium.
+
+## Outcome
+
+The page works offline with a local portrait. The sources section links to the original references.
+
+## Project notes
+
 Oasis Infobyte · Web Development and Designing · Level 2, Task 2
 
 Open index.html in any modern browser. The page uses semantic HTML, CSS Grid and a local WebP portrait. No installation or network access is required to read it.
